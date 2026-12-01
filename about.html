@@ -1,16 +1,149 @@
-<section id="about-chengappa">
-  
-  <p>
-    <strong>Chengappa Thumisi</strong> is a Senior Technical Superintendent in the Department of Physics at the <em>Indian Institute of Technology, Hyderabad</em>.  
-  </p>
-  <p>
-    With an M.Sc. in Condensed Matter Physics from Sri Venkateswara University, he brings deep expertise in Condensed Matter Physics,optics, lasers, nanophotonics, and applied photonics.   
-  </p>
-  <p>
-    Chengappa plays a key role in handling advanced research equipment such as Multimodal Scanning Probe Microscope - atomic force microscopy (AFM), Ultra High Sensitive MOKE Magnetometer and Zeta 3D Profilometer.  
-  </p>
-  <p>
-    In addition to his technical contributions, he is passionate about innovation, education, and community-building, blending his scientific skills with a collaborative spirit.  
-  </p>
-</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Chengappa</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --text-heading: #0f172a;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-body);
+      font-family: var(--font-family);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.25rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .about-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--accent);
+      border-radius: 16px;
+      max-width: 680px;
+      width: 100%;
+      padding: 2.75rem 2.5rem;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .about-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.08);
+    }
+
+    .card-badge {
+      display: inline-block;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+    }
+
+    .about-card h1 {
+      color: var(--text-heading);
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .about-card p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--text-body);
+      margin-bottom: 1.25rem;
+    }
+
+    .about-card p:last-of-type {
+      margin-bottom: 2rem;
+    }
+
+    .highlight {
+      color: var(--text-heading);
+      font-weight: 600;
+    }
+
+    .pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .pillar-tag {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: #f1f5f9;
+      padding: 0.4rem 0.9rem;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .about-card {
+        padding: 2rem 1.5rem;
+      }
+
+      .about-card h1 {
+        font-size: 1.45rem;
+      }
+
+      .about-card p {
+        font-size: 0.98rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <article class="about-card">
+    <span class="card-badge">About Me</span>
+    
+    <h1>Welcome to my corner of the internet.</h1>
+    
+    <p>
+      I’m <span class="highlight">Chengappa</span>—a lifelong learner, problem-solver, and believer in the power of community.
+    </p>
+    
+    <p>
+      I’m driven by two simple things: <span class="highlight">curiosity</span> and <span class="highlight">connection</span>. I love taking big, complicated concepts and breaking them down into clear, visual stories that anyone can grasp. Whether I’m brainstorming a new creative project, helping someone grasp a tricky idea, or collaborating with a team, I try to bring patience, clarity, and enthusiasm to the table.
+    </p>
+
+    <div class="pillars">
+      <span class="pillar-tag">Curiosity</span>
+      <span class="pillar-tag">Visual Storytelling</span>
+      <span class="pillar-tag">Problem Solving</span>
+      <span class="pillar-tag">Community</span>
+    </div>
+  </article>
+
+</body>
+</html>
